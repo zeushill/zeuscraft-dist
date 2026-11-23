@@ -1,6 +1,6 @@
 {
-    "version":  "5.0.2",
-    "file":  "https://github.com/zeushill/zeuscraft-dist/releases/download/v5.0.2/ZeusCraft-5.0.2.zip",
-    "releasedAt":  "2026-11-12",
-    "notes":  "5.0.2 — 확장을 껐다 켜도 남은 그림을 갤러리에서 이어서 받음 · 도구가 다른 번호표로 만든 그림도 씬 순서대로 가져옴 · 그림 수집이 끊기지 않도록 보강"
+    "version":  "5.1.0",
+    "file":  "https://github.com/zeushill/zeuscraft-dist/releases/download/v5.1.0/ZeusCraft-5.1.0.zip",
+    "releasedAt":  "2026-11-24",
+    "notes":  "5.1.0 — 연결 도구 v2 직결: 프롬프트를 10개씩 묶어 보내고 묶음이 끝나면 다음 10개 · 그림을 도구가 바로 돌려줌(갤러리 수집·붙여넣기 단계 없앰) · 속도 설정을 [묶음 크기] 하나로"
 }
